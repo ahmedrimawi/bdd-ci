@@ -16,3 +16,4 @@ Expect two passed scenarios. Open target/cucumber.html for the report.
 
 Try adding a row under Examples with username guest, case valid, password practice and message Invalid credentials. Rerun to check the username rule.
 For your own test site, change open and selectors in LoginPage, then update feature data and expectations. Keep real secrets out of feature files and reports.
+# bdd-ci
