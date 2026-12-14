@@ -1,0 +1,20 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Login practice</title>
+<style>body{font:18px system-ui;background:#edf4fa;color:#123}form{margin:10vh auto;padding:32px;background:white;max-width:340px;border-radius:16px}input,button{box-sizing:border-box;width:100%;padding:12px;margin:8px 0 20px;font:inherit}button{background:#1456ac;color:white;border:0;border-radius:6px}</style>
+<form>
+<h1>Practice login</h1>
+<label>Username<input id="username" required></label>
+<label>Password<input id="password" type="password" required></label>
+<button id="submit">Sign in</button>
+<div role="status" id="message"></div>
+</form>
+<script>
+document.querySelector('form').onsubmit = event => {
+  event.preventDefault();
+  const read = id => document.getElementById(id).value;
+  document.getElementById('message').textContent =
+    read('username') === 'demo' && read('password') === 'practice'
+      ? 'Welcome, demo' : 'Invalid credentials';
+};
+</script>
